@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\bin\Debug\net9.0\Rabaty.exe
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\bin\Debug\net9.0\Rabaty.deps.json
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\bin\Debug\net9.0\Rabaty.runtimeconfig.json
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\bin\Debug\net9.0\Rabaty.dll
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\bin\Debug\net9.0\Rabaty.pdb
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.dll
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\refint\Rabaty.dll
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.pdb
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\Rabaty.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\ConsoleApp1\Rabaty\obj\Debug\net9.0\ref\Rabaty.dll
